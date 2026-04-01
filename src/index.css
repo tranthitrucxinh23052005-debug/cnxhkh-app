@@ -1,0 +1,17 @@
+/* ReactFlow hoạt động bình thường */
+.react-flow__pane {
+  pointer-events: all;
+}
+
+/* Không cần hack node */
+.react-flow__node,
+.react-flow__edge {
+  pointer-events: all;
+}
+
+/* UI overlay nổi */
+.overlay-ui {
+  position: absolute;
+  z-index: 50;
+  pointer-events: auto;
+}

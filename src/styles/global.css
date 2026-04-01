@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Mặc định là Tiên Cảnh (sáng), khi có class dark sẽ chuyển thành Huyền Cảnh (tối) */
+    @apply bg-immortal-sky text-immortal-text font-serif transition-colors duration-700;
+  }
+  
+  /* Bắt buộc áp dụng màu tối cho toàn bộ khung nền khi bật Dark Mode */
+  .dark body {
+    @apply bg-[#0f172a] text-gray-200;
+  }
+}
+
+/* Tùy chỉnh thanh cuộn cho mượt mà như mây bay */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-zen-teal/30 rounded-full;
+}
